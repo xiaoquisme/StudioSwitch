@@ -21,6 +21,6 @@ UI_TEST 编译条件用于开发时实机往返测试，会实际启用再停用
 
 ## 下载与发布
 
-从 [Releases](https://github.com/xiaoquisme/StudioSwitch/releases) 下载 Apple Silicon 版 ZIP 和同名的 .sha256 文件。在下载目录运行 `shasum -a 256 -c StudioSwitch-v1.0.0-macOS-arm64.zip.sha256`，版本号按实际文件名替换。校验通过后解压安装。应用使用 ad hoc 签名，未经 Apple 公证。
+从 [Releases](https://github.com/xiaoquisme/StudioSwitch/releases) 下载 Apple Silicon 版 ZIP 和同名的 .sha256 文件。在下载目录运行 `shasum -a 256 -c StudioSwitch-v1.0.1-macOS-arm64.zip.sha256`，版本号按实际文件名替换。校验通过后解压安装。应用使用 ad hoc 签名，未经 Apple 公证。
 
-发布时在已推送的目标提交上创建新标签，例如 `git tag v1.0.1 && git push origin v1.0.1`。仅使用 v主版本.次版本.修订号 格式。GitHub Actions 将标签版本写入构建副本，编译应用，解压验证签名，再创建包含 ZIP 和校验文件的 Release。日常推送 main 不触发发布。
+发布时在已推送的目标提交上创建新标签，例如 `git tag v1.0.2 && git push origin v1.0.2`。仅使用 v主版本.次版本.修订号 格式。GitHub Actions 将标签版本写入构建副本，编译应用，解压验证签名，再创建包含 ZIP 和校验文件的 Release。日常推送 main 不触发发布。
